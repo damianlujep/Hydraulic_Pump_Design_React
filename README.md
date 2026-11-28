@@ -1,5 +1,7 @@
 # Hydraulic Pump Design with React
 
+> **Note:** this repository is the 2023 UI prototype of the tool. The current version runs on React + TypeScript, a Spring Boot 4 / Java 25 gateway and a Python/FastAPI/SciPy calculation service (private repositories).
+
 Project developed with React and Material-UI from scratch. 
 User interface which collects all the necessary parameters to design a hydraulic pump for the Oil & Gas industry. 
 
